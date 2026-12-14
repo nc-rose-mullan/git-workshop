@@ -1,2 +1,4 @@
 Hello from my project
 Here is some more information about my project. I've added a first feature!
+
+Some more important info
